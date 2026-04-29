@@ -1,59 +1,36 @@
-# GifsApp
+# 🎬 GifsApp - Search & Discover
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.10.
+<p align="center">
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TS">
+  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+</p>
 
-## Development server
+> Una Single Page Application (SPA) potente y fluida para explorar el universo de los GIFs, conectada directamente con la API de Giphy.
 
-To start a local development server, run:
+### 🌐 Demo en Vivo
+🚀 **[Ver Proyecto en Vercel](https://giff-app-angular.vercel.app)**
 
-```bash
-ng serve
-```
+### 🚀 Funcionalidades Key
+- ✅ **Búsqueda Inteligente:** Encuentra cualquier GIF al instante.
+- ✅ **Persistencia Local:** Tu historial de búsqueda se guarda para que no pierdas nada.
+- ✅ **Sidebar Dinámico:** Navegación rápida entre tus términos buscados recientemente.
+- ✅ **Optimización de Imágenes:** Carga eficiente para una experiencia de usuario veloz.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### 🔧 Instalación y Setup
+1. **Clonar:** `git clone https://github.com/lavecchiarocco/GiffAppAngular.git`
+2. **Instalar dependencias:** `npm install`
+3. **Lanzar:** `ng serve`
 
-## Code scaffolding
+### 🏗️ Arquitectura del Proyecto
+Este proyecto sigue las mejores prácticas de Angular, utilizando:
+- **Servicios:** Para la gestión de datos y peticiones HTTP.
+- **Interfaces:** Para un control estricto de los datos de la API.
+- **Componentes Modulares:** Estructura limpia y escalable.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
+### 🤝 Contribuciones
+¡Las sugerencias son bienvenidas! Siente libre de hacer un fork y enviar un PR.
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
+<p align="right">Desarrollado por <b>Rocco Lavecchia</b></p>
